@@ -1,0 +1,1 @@
+export default function Home(){return(<main><h1>Tanga Hustle – Ultra C++ Free Stack</h1></main>)}
